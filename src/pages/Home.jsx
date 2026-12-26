@@ -102,11 +102,11 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <div className="service-grid">
-            {services.map((service) => (
-              <ServiceCard service={service} key={service.slug} />
-            ))}
-          </div>
+         <div className="service-grid">
+  {[services[1], services[0], ...services.slice(2)].map((service) => (
+    <ServiceCard service={service} key={service.slug} />
+  ))}
+</div>
         </div>
       </section>
       <section className="why-section">
